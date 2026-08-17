@@ -1,0 +1,39 @@
+{
+  "background_color": "#c5f4ff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "VozGrav",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "VozGrav",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "description": "Gravador de voz.",
+  "lang": "pt",
+
+
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+
+  ],
+
+  "screenshots": [
+      {
+           "src": "screenshots/inicio.png",
+           "sizes": "1920x1080",
+           "type": "image/png",
+           "form_factor": "narrow"
+      }
+    ]
+  }
